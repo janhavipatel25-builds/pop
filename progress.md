@@ -59,3 +59,8 @@ Living status log. Read at the start of every session; update at the end.
 
 ### 2026-11-18 · Web demo task 9 (Builder): accessibility pass
 - Manual audit (no axe/Lighthouse available without installing). Fixed in `web/index.html`: focus moves to Pause after Start and to Start after Reset; canvas is `aria-hidden`; reduced motion turns the cursor push fully off. Contrast, 400px reflow, tab order, hidden screens and leave under reduced motion all pass. Not committed.
+
+### 2026-12-07 · Docs refresh (MJ)
+- Jahnavi asked for 8-10 commits today and said to make them. Working tree was clean, so the real work was plan task 14: docs still described bubbles.
+- Branch `docs/web-demo-writeup` (off `develop`, local only, not pushed): README (status, try-it, how it's built), product brief (idea, flow, scope, open questions), design spec (butterfly states, timings), plan status column, draft release notes, CLAUDE.md run/test commands, this file.
+- Not done: tag `v0.1.0`, GIF/screenshot, retro for phase 2, Pages go-live check. Next step: Jahnavi reviews the branch, pushes and opens a PR into `develop`.
