@@ -1,14 +1,14 @@
-# Pop 🫧
+# Pop 🦋
 
-> A Mac break timer that makes pausing a little joyful.
+> A break timer that makes pausing a little joyful.
 
-**Status:** Phase 0 — planning. Nothing to download yet.
+**Status:** web demo built (v0.1). The Mac app is next.
 
 ## What it is
-Pop lives in your Mac menu bar. Pick 20, 40 or 60 minutes. When time's up, a bubble forms on your screen and grows for 5 seconds. It stays until you pop it. Pop it, and you get a small prompt to rest (like "Find 5 things 20 feet away").
+Pick 20, 40 or 60 minutes and start working. When time's up, a butterfly made of tiny dots flies in over the page, lands, flutters and waits. Press **Close for now** and it flies away. Tap **Start again** when you're ready; nothing restarts by itself. If you ignore it, it leaves on its own after 10 minutes.
 
 ## Why
-Most break timers are forgettable or annoying, so people snooze them. In Pop, the reminder *is* the fun part: you play with it instead of dismissing it.
+Most break timers are forgettable or annoying, so people snooze them. In Pop, the reminder *is* the nice part: something gentle shows up, and you stay in control.
 
 ## Origin story
 Pop started as a physical bubble timer that Jahnavi Patel and Abhiram Rajilan designed for the IDHA "Future By Design" competition (2019, awarded). This is the digital version, built and shipped.
