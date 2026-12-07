@@ -64,7 +64,7 @@ Specialists can't call each other; MJ coordinates.
 - Conventional commits: `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`.
 - **Never force-push.** The very first commit on `main` is the only direct commit to `main`.
 
-## Commands (placeholders, filled in as we build)
-- Run: `TBD`
-- Test: `TBD`
-- Build: `TBD`
+## Commands
+- Run (web demo): `python3 -m http.server`, then open `http://localhost:8000/web/` (add `?fast=1` for 1 min = 1 s)
+- Test: `node tests/web-demo.mjs` (about 2 min; needs Chrome; Playwright is found in the npx cache)
+- Build: none for the web demo (one plain HTML file). The Mac app (Tauri) is TBD.
