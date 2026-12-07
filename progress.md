@@ -3,12 +3,13 @@
 Living status log. Read at the start of every session; update at the end.
 
 ## Current status
-- **Phase:** 0 (scoping / template). Next: Phase 1, design the feel.
-- **Repo:** https://github.com/janhavipatel25-builds/pop (public). Branches `main` and `develop` pushed. Currently on `develop`.
+- **Phase:** 2 (web demo) built and merged to `develop` (PR #5). Publishing to GitHub Pages and the write-up are in progress. Next: Mac app (Tauri).
+- **Repo:** https://github.com/janhavipatel25-builds/pop (public). Branches `main` and `develop` pushed.
+- **Open branches (2026-12-07):** `chore/pages-root-index` (root `index.html` for Pages, 1 commit, not merged) and `docs/web-demo-writeup` (docs refresh, local only).
 
 ## Phases
-- [ ] 1. Design the feel (in progress: tasks 1-2 done; task 3 Figma on hold while we nail the bubble interaction in `explorations/bubble/pop-prototype.html`) (Figma + `explorations/bubble/pop-prototype.html`)
-
+- [x] 1. Design the feel: butterfly chosen over bubbles (2026-11-17); bubble work parked in `explorations/bubble/`
+- [~] 2. Web demo: built, tested (82 checks), design-QA'd and reviewed; going live on Pages
 ## NEXT SESSION: start here
 - **NEW (2026-11-15): butterfly exploration.** Jahnavi isn't in love with the bubbles but loves the glyph/ASCII-art look. Idea: a glyph butterfly flies in and reacts to the cursor. Bubble work moved to `explorations/bubble/`; butterfly gets `explorations/butterfly/` (her references go in `inspiration/`). Not building yet. Decided: flat ink look (like her references), one butterfly, ending is a button (wording TBD by her, working title "Close for now"), cursor nudges nearby dots away and they settle back. Draft brief: `explorations/butterfly/brief.md` (ink = red-orange; rest prompts paused; shape built with code first. Open: button wording). **Built (2026-11-15), v2:** `explorations/butterfly/butterfly-prototype.html` (open in browser; `CFG` block at top; **B** background, **R** fly in again). Rebuilt as a real 3D butterfly after Jahnavi's feedback (v1 was a flat front-facing sticker): enters from a random corner, faces its flight direction, banks into turns, camera looks down at an angle so side / 3-4 / head-on / tail-on views happen naturally. Redrawn shape: forewing, hindwing + tail, dense border with pale spots, veins, eyespot, 3D body, antennae (~1,600 dots). Wings flap with the tip lagging; flap-then-glide. ~60 fps in test browser. Cursor push kept from v1 but NOT yet re-tested on v2; Jahnavi will give hover feedback next. Debug: add `?freeze=1&tilt=1.5708` to the URL for a fixed top-down shape view. NOT yet in: button, dissolve on leaving, legibility shadow, keyboard/screen-reader support, rest prompts. Ideas not built: soft ground shadow for depth.
 - **v3 motion pass (2026-11-15):** per Jahnavi (erratic flutter + bobbing; does something: lands on a corner/edge, flutters a couple times, takes off; visible body motion). Added: sudden swerves and speed changes, rise on each downstroke + forward hop per beat, glides that sink, body pitch + abdomen sway per beat, flap ~2/sec. State machine: enter -> fly (8-13s) -> seek -> perch (5-8s, wings flat against the screen, 2-3 flutters then settle) -> takeoff -> fly. **L** key = land now (test aid). Measured in test browser: bob ~15px, turn rate mean 2 rad/s (max 6), speed 100-200, full landing cycle works. NOT verified by eye: how the motion actually feels (I only see stills).
@@ -26,7 +27,6 @@ Living status log. Read at the start of every session; update at the end.
 - **Backgrounds added (2026-11-15):** `explorations/bubble/pop-prototype.html` now has 9 (press **B**): dusk, dark app, light document, code editor, busy photo, vivid blue, bright yellow, pure black, pure white. Jahnavi to review how the bubble reads on each.
 - Then, maybe: refine the bubble colours a little (Jahnavi: "maybe or not"). Background first.
 - After the bubble is nailed: buttons and prompts design.
-- [ ] 2. Web demo
 - [ ] 3. Mac app (Tauri)
 - [ ] 4. Polish + accessibility
 - [ ] 5. Ship (`v1.0.0`)
