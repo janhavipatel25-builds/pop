@@ -45,18 +45,17 @@ Pop is a break timer. After your chosen work time (20, 40 or 60 minutes), a butt
 ## 6. Scope
 
 **In V1**
-- Mac menu-bar app
+- Web demo (built): start screen, countdown, butterfly at zero, "Close for now", fly-away, "Start again", 10-minute auto-leave
 - Choice of work time: 20, 40 or 60 min
-- A pour of small and medium bubbles from the bottom-left that fills about 70% of the screen
-- Pop animation + a rotating rest prompt after about 8 to 10 pops (prompt list written in `design-spec.md`)
-- Tap to start again
-- Web demo page (try the bubble in a browser)
-- Accessibility basics: keyboard pop (Space / Enter / Esc), respects reduced motion
+- Demo helper: "Skip to the end" button with a one-line explainer
+- Accessibility basics: keyboard (Space / Enter / Esc), screen-reader announcement, reduced motion
+- Mac menu-bar app (next): the same butterfly over any app
 
 **Parked (later)**
+- Rest prompts (the list of 18 is kept in `design-spec.md`)
+- More garden elements and nature sounds
+- The bubble idea (`explorations/bubble/`)
 - Custom durations
-- More break interactions (blow bubbles into the mic, breathing bubble, bubble wrap)
-- Sound
 - Windows / Chrome extension
 - Pausing during meetings or focus modes
 
@@ -75,17 +74,16 @@ Pop is a break timer. After your chosen work time (20, 40 or 60 minutes), a butt
 
 ## 9. Decided
 
-- **Screen sharing:** accepted for V1. If a call is being shared, others may see the bubble.
-- **Clicks around the bubbles:** you can keep working in the gaps *between* bubbles. You can't click through a bubble: clicking its surface pops it.
+- **Screen sharing:** accepted for V1. If a call is being shared, others may see the butterfly.
 - **Mac sleeps mid-timer:** on wake, Pop asks if you want to reset. If you don't, it resumes.
+- **Ignored butterfly:** leaves by itself after 10 minutes.
+- **Closing:** the butterfly flies away; nothing restarts without you.
+- **Legibility:** no halo behind the dots in the web demo; revisit in the Mac app.
+
+Full list with dates: `decisions.md`.
 
 ## 10. Open questions
 
-**Decided 2026-11-04 to 11-11** (see `decisions.md`)
-- **Multiple monitors:** the screen you're using.
-- **Where bubbles start:** the bottom-left corner.
-- **Rest prompts:** v1 list of 18 is in `design-spec.md`.
-
-**Design phase (Phase 1)**
-1. **Look:** colours, fonts, bubble style (Figma).
-2. **Pour:** speed, bubble sizes and counts, how many pops reveal the prompt (prototype).
+- **Name:** keep "Pop" or rename for the garden concept?
+- **Mac app:** which screen the butterfly appears on, and how it floats over other apps and stays readable on any background.
+- **Look details:** final colours and fonts.
