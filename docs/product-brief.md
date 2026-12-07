@@ -2,13 +2,15 @@
 
 > A break timer that makes pausing a little joyful.
 
-**Owner:** Jahnavi Patel · **Status:** Phase 0 (scoping) · **Last updated:** Nov 11, 2026
+**Owner:** Jahnavi Patel · **Status:** web demo built · **Last updated:** Dec 7, 2026
 
 ---
 
 ## 1. The idea in one line
 
-Pop is a Mac menu-bar timer. After your chosen work time (20, 40 or 60 minutes), small and medium bubbles pour in from the bottom-left corner of your screen and fill most of it. You pop a few, and you get a small prompt to rest.
+Pop is a break timer. After your chosen work time (20, 40 or 60 minutes), a butterfly made of tiny dots flies in over whatever you're doing. It stays until you press **Close for now**, then flies away.
+
+> Bigger concept (2026-11-17): **Pomodoro Garden**. Each work session brings a new garden element; the butterfly is the first. The name may change from Pop later. The bubble idea is parked (see `explorations/bubble/`).
 
 ## 2. Why it exists
 
@@ -32,15 +34,13 @@ Pop is a Mac menu-bar timer. After your chosen work time (20, 40 or 60 minutes),
 
 ## 5. The V1 experience
 
-1. **Start:** click the Pop icon in the Mac menu bar → pick **20, 40 or 60 min** → start.
-2. **Work:** the menu bar shows the minutes left (e.g. `18m`).
-3. **The pour:** at 0, small and medium bubbles pour in from the **bottom-left corner**, over any app. The pour stops at about **70%** of the screen, so there are gaps.
-4. **Pop:** tap bubbles to pop them. Pop **about 8 to 10** (to be tuned in the prototype).
-5. **Rest prompt:** then **one rest prompt** appears, different each time. Examples:
-   - "Find 5 things that are 20 feet away."
-   - "Take a small walk."
-   - "Time to hydrate."
-6. **Start again:** tap **Start again** when you're ready. The leftover bubbles float away. No auto-restart.
+1. **Start:** pick **20, 40 or 60 min** (20 is preselected) and press Start.
+2. **Work:** a countdown shows the time left (e.g. `18m`, then seconds in the last minute). Pause, Resume and Reset are there if needed. The Mac app will show it in the menu bar.
+3. **Time's up:** the butterfly flies in from a corner, over the page. A screen reader hears "Time for a break."
+4. **Rest:** it flutters, lands on a side wall, folds its wings and takes off again. The **Close for now** button waits at the bottom of the screen.
+5. **Close for now:** the butterfly flies off the screen. Space, Enter or Esc work too.
+6. **Start again:** tap **Start again** when you're ready. No auto-restart.
+7. **If ignored:** after 10 minutes the butterfly leaves by itself.
 
 ## 6. Scope
 
