@@ -34,23 +34,23 @@ Date: 2026-11-17. Today's ship = web demo on GitHub Pages. Mac app (Tauri) comes
 
 Order matters. Each task is on its own short branch off `develop` (or stacked on `feature/web-demo` if you prefer fewer PRs today; see Q3).
 
-| # | Task | Owner | Done when | Size |
-|---|---|---|---|---|
-| 0 | Park the exploration files: commit `explorations/` and the doc edits on a proper branch (they are untracked on the wrong branch now) | You (git) + MJ gives commands | `develop` has the prototype; clean `git status` | XS |
-| 1 | Copy prototype to `web/index.html`; wrap it so the butterfly can be started and stopped by code (`startButterfly()`, `stopButterfly()`), not auto-run | Builder | Page opens; calling start shows the butterfly as before | S |
-| 2 | Start screen: 20 / 40 / 60 pick (default 20) + Start button | Builder | Pick a time, press Start, screen changes to Working | S |
-| 3 | Working screen: countdown in menu-bar style ("18m", then seconds in last minute), Pause/Resume, Reset | Builder | Time ticks correctly; pause holds; reset goes to Start screen. Timer uses real clock time, so a background tab does not drift | M |
-| 4 | Hook timer to butterfly: at 0 it flies in from a corner, flutters, lands, rests, takes off, repeats; overlays the page | Builder | Countdown reaching 0 starts the butterfly over the page | S |
-| 5 | The "Close for now" button (working title), always visible, large, readable on any background; Space/Enter and Esc work; focus moves to it when time is up | Builder | Keyboard-only run works; button has visible focus ring | M |
-| 6 | New **leave** state: butterfly flies off-screen (faster than arrival), then returns to Start screen (the "Start again" moment). No auto-restart | Builder | Press button: butterfly exits, Start screen shows, nothing restarts by itself | M (the riskiest task) |
-| 7 | 10-minute auto-leave if ignored (reuses leave state) | Builder | Test with a CFG override (e.g. 10 seconds) and see it leave; real value stays 10 min | XS |
-| 8 | Demo helpers: "Skip to the end" button + one-line explainer ("Normally this waits 20-60 min. Skip ahead to meet the butterfly.") | Builder | Click skip: butterfly arrives at once | S |
-| 9 | Accessibility pass: reduced-motion version (calm, slow, mostly still), `aria-live` announcement "Time for a break" at 0, contrast check on text and button | Builder, then Tester | Reduced-motion on = no fast flapping; screen reader announces; contrast passes | M |
-| 10 | Automated tests for timer logic (20/40/60, pause, reset, skip, 10-min leave) + a manual checklist in `docs/test-plan.md` | Tester | Tests run and pass; checklist exists | M |
-| 11 | Design QA: compare feel to the prototype (arrival, landing, leave) and check button and countdown against the spec | Design QA | Written list of differences; blockers fixed | S |
-| 12 | Review the branch | Reviewer | Read-only review; blockers fixed | S |
-| 13 | **You commit and merge** to `develop`. Then release: `develop` to `main`, copy to root `index.html`, enable Pages | You (with approvals) | Demo URL loads on your phone/laptop | S |
-| 14 | Write-up: README link and screenshot/GIF, release notes, update `decisions.md`, `product-brief.md` and `progress.md` to the garden/butterfly flow, tag `v0.1.0` (web demo) | Shipper | Docs match what shipped | S |
+| # | Task | Owner | Done when | Size | Status |
+|---|---|---|---|---|---|
+| 0 | Park the exploration files: commit `explorations/` and the doc edits on a proper branch (they are untracked on the wrong branch now) | You (git) + MJ gives commands | `develop` has the prototype; clean `git status` | XS | done |
+| 1 | Copy prototype to `web/index.html`; wrap it so the butterfly can be started and stopped by code (`startButterfly()`, `stopButterfly()`), not auto-run | Builder | Page opens; calling start shows the butterfly as before | S | done |
+| 2 | Start screen: 20 / 40 / 60 pick (default 20) + Start button | Builder | Pick a time, press Start, screen changes to Working | S | done |
+| 3 | Working screen: countdown in menu-bar style ("18m", then seconds in last minute), Pause/Resume, Reset | Builder | Time ticks correctly; pause holds; reset goes to Start screen. Timer uses real clock time, so a background tab does not drift | M | done |
+| 4 | Hook timer to butterfly: at 0 it flies in from a corner, flutters, lands, rests, takes off, repeats; overlays the page | Builder | Countdown reaching 0 starts the butterfly over the page | S | done |
+| 5 | The "Close for now" button (working title), always visible, large, readable on any background; Space/Enter and Esc work; focus moves to it when time is up | Builder | Keyboard-only run works; button has visible focus ring | M | done |
+| 6 | New **leave** state: butterfly flies off-screen (faster than arrival), then returns to Start screen (the "Start again" moment). No auto-restart | Builder | Press button: butterfly exits, Start screen shows, nothing restarts by itself | M (the riskiest task) | done |
+| 7 | 10-minute auto-leave if ignored (reuses leave state) | Builder | Test with a CFG override (e.g. 10 seconds) and see it leave; real value stays 10 min | XS | done |
+| 8 | Demo helpers: "Skip to the end" button + one-line explainer ("Normally this waits 20-60 min. Skip ahead to meet the butterfly.") | Builder | Click skip: butterfly arrives at once | S | done |
+| 9 | Accessibility pass: reduced-motion version (calm, slow, mostly still), `aria-live` announcement "Time for a break" at 0, contrast check on text and button | Builder, then Tester | Reduced-motion on = no fast flapping; screen reader announces; contrast passes | M | done |
+| 10 | Automated tests for timer logic (20/40/60, pause, reset, skip, 10-min leave) + a manual checklist in `docs/test-plan.md` | Tester | Tests run and pass; checklist exists | M | done |
+| 11 | Design QA: compare feel to the prototype (arrival, landing, leave) and check button and countdown against the spec | Design QA | Written list of differences; blockers fixed | S | done |
+| 12 | Review the branch | Reviewer | Read-only review; blockers fixed | S | done |
+| 13 | **You commit and merge** to `develop`. Then release: `develop` to `main`, copy to root `index.html`, enable Pages | You (with approvals) | Demo URL loads on your phone/laptop | S | in progress |
+| 14 | Write-up: README link and screenshot/GIF, release notes, update `decisions.md`, `product-brief.md` and `progress.md` to the garden/butterfly flow, tag `v0.1.0` (web demo) | Shipper | Docs match what shipped | S | in progress |
 
 Builder explains each task after building (what + why, one line per new idea). Each agent appends to its learnings file.
 
