@@ -2,13 +2,15 @@
 
 > A break timer that makes pausing a little joyful.
 
-**Owner:** Jahnavi Patel · **Status:** Phase 0 (scoping) · **Last updated:** Nov 11, 2026
+**Owner:** Jahnavi Patel · **Status:** web demo built · **Last updated:** Dec 7, 2026
 
 ---
 
 ## 1. The idea in one line
 
-Pop is a Mac menu-bar timer. After your chosen work time (20, 40 or 60 minutes), small and medium bubbles pour in from the bottom-left corner of your screen and fill most of it. You pop a few, and you get a small prompt to rest.
+Pop is a break timer. After your chosen work time (20, 40 or 60 minutes), a butterfly made of tiny dots flies in over whatever you're doing. It stays until you press **Close for now**, then flies away.
+
+> Bigger concept (2026-11-17): **Pomodoro Garden**. Each work session brings a new garden element; the butterfly is the first. The name may change from Pop later. The bubble idea is parked (see `explorations/bubble/`).
 
 ## 2. Why it exists
 
@@ -32,31 +34,28 @@ Pop is a Mac menu-bar timer. After your chosen work time (20, 40 or 60 minutes),
 
 ## 5. The V1 experience
 
-1. **Start:** click the Pop icon in the Mac menu bar → pick **20, 40 or 60 min** → start.
-2. **Work:** the menu bar shows the minutes left (e.g. `18m`).
-3. **The pour:** at 0, small and medium bubbles pour in from the **bottom-left corner**, over any app. The pour stops at about **70%** of the screen, so there are gaps.
-4. **Pop:** tap bubbles to pop them. Pop **about 8 to 10** (to be tuned in the prototype).
-5. **Rest prompt:** then **one rest prompt** appears, different each time. Examples:
-   - "Find 5 things that are 20 feet away."
-   - "Take a small walk."
-   - "Time to hydrate."
-6. **Start again:** tap **Start again** when you're ready. The leftover bubbles float away. No auto-restart.
+1. **Start:** pick **20, 40 or 60 min** (20 is preselected) and press Start.
+2. **Work:** a countdown shows the time left (e.g. `18m`, then seconds in the last minute). Pause, Resume and Reset are there if needed. The Mac app will show it in the menu bar.
+3. **Time's up:** the butterfly flies in from a corner, over the page. A screen reader hears "Time for a break."
+4. **Rest:** it flutters, lands on a side wall, folds its wings and takes off again. The **Close for now** button waits at the bottom of the screen.
+5. **Close for now:** the butterfly flies off the screen. Space, Enter or Esc work too.
+6. **Start again:** tap **Start again** when you're ready. No auto-restart.
+7. **If ignored:** after 10 minutes the butterfly leaves by itself.
 
 ## 6. Scope
 
 **In V1**
-- Mac menu-bar app
+- Web demo (built): start screen, countdown, butterfly at zero, "Close for now", fly-away, "Start again", 10-minute auto-leave
 - Choice of work time: 20, 40 or 60 min
-- A pour of small and medium bubbles from the bottom-left that fills about 70% of the screen
-- Pop animation + a rotating rest prompt after about 8 to 10 pops (prompt list written in `design-spec.md`)
-- Tap to start again
-- Web demo page (try the bubble in a browser)
-- Accessibility basics: keyboard pop (Space / Enter / Esc), respects reduced motion
+- Demo helper: "Skip to the end" button with a one-line explainer
+- Accessibility basics: keyboard (Space / Enter / Esc), screen-reader announcement, reduced motion
+- Mac menu-bar app (next): the same butterfly over any app
 
 **Parked (later)**
+- Rest prompts (the list of 18 is kept in `design-spec.md`)
+- More garden elements and nature sounds
+- The bubble idea (`explorations/bubble/`)
 - Custom durations
-- More break interactions (blow bubbles into the mic, breathing bubble, bubble wrap)
-- Sound
 - Windows / Chrome extension
 - Pausing during meetings or focus modes
 
@@ -75,17 +74,16 @@ Pop is a Mac menu-bar timer. After your chosen work time (20, 40 or 60 minutes),
 
 ## 9. Decided
 
-- **Screen sharing:** accepted for V1. If a call is being shared, others may see the bubble.
-- **Clicks around the bubbles:** you can keep working in the gaps *between* bubbles. You can't click through a bubble: clicking its surface pops it.
+- **Screen sharing:** accepted for V1. If a call is being shared, others may see the butterfly.
 - **Mac sleeps mid-timer:** on wake, Pop asks if you want to reset. If you don't, it resumes.
+- **Ignored butterfly:** leaves by itself after 10 minutes.
+- **Closing:** the butterfly flies away; nothing restarts without you.
+- **Legibility:** no halo behind the dots in the web demo; revisit in the Mac app.
+
+Full list with dates: `decisions.md`.
 
 ## 10. Open questions
 
-**Decided 2026-11-04 to 11-11** (see `decisions.md`)
-- **Multiple monitors:** the screen you're using.
-- **Where bubbles start:** the bottom-left corner.
-- **Rest prompts:** v1 list of 18 is in `design-spec.md`.
-
-**Design phase (Phase 1)**
-1. **Look:** colours, fonts, bubble style (Figma).
-2. **Pour:** speed, bubble sizes and counts, how many pops reveal the prompt (prototype).
+- **Name:** keep "Pop" or rename for the garden concept?
+- **Mac app:** which screen the butterfly appears on, and how it floats over other apps and stays readable on any background.
+- **Look details:** final colours and fonts.

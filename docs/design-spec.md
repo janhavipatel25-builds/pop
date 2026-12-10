@@ -1,19 +1,32 @@
-# Design spec (stub)
+# Design spec
 
-Filled in during Phase 1. Source of truth for the bubble feel is `explorations/bubble/pop-prototype.html`. A butterfly exploration lives in `explorations/butterfly/`; no choice made yet.
+Source of truth for the butterfly feel: `explorations/butterfly/butterfly-prototype.html` (built into `web/index.html`). The bubble idea is parked; its notes and Figma frames below are kept for reference.
 
-## Bubble states (updated 2026-11-11: the pour)
-> Replaces the earlier single-big-bubble idea. Big-bubble Figma frames are kept for reference only.
+## Butterfly states (web demo, 2026-12-07)
+1. **Idle / working**: no butterfly. The countdown shows the time left (e.g. `18m`, then seconds in the last minute).
+2. **Enter**: timer hits 0. The butterfly flies in from a random corner, over the page. Screen readers hear "Time for a break." No visible text in the centre.
+3. **Fly**: erratic, gentle flight, mostly across the screen so the side view shows. Wings always beating.
+4. **Perch**: lands head-up on a left or right wall, wings folded upright, a few small flaps, then still. Takes off again after 5 to 8 seconds.
+5. **Leave**: **Close for now** (or Space / Enter / Esc) makes it speed up and exit the nearest edge in about 1.4 to 3.2 seconds. If ignored it leaves by itself after 10 minutes.
+6. **Start again**: the start screen returns with **Start again** focused. No auto-restart.
 
-1. **Idle**: no bubble. Menu bar shows minutes left (e.g. `18m`).
-2. **Pour**: timer hits 0. Small and medium bubbles pour in from the **bottom-left corner**, over any app.
-3. **Filled**: the pour stops at about **70%** of the screen. Gaps stay clickable.
-4. **Pop**: tap/click a bubble (or Space / Enter / Esc) → pop animation. Pop about 8 to 10.
-5. **Rest prompt**: one prompt, different each time, with a **Start again** button. Remaining bubbles float away on Start again.
+## Look
+- Flat ink look, one butterfly built from about 1,600 dots. Ink colour is red-orange; filled buttons use `#c43d20` (white text 5.2:1).
+- The button sits at the bottom-centre with a deep red fill, white ring and a small "space" key-cap (hidden on touch screens).
+- Reduced motion: calmer flap, no cursor push.
 
-## Timings known so far
-- Pour duration, bubble sizes and counts: TBD in the prototype (old 5s grow no longer applies).
-- Everything else: TBD (pop animation, prompt reveal).
+## Timings known
+- Flap about 16 rad/s, flap-then-glide removed (always beating). Speed about 160.
+- Fly 8 to 13 s, perch 5 to 8 s. Exit 1.4 to 3.2 s. Auto-leave 10 min (10 s with `?fast=1`).
+
+## Still open
+- Final colours and fonts, legibility on busy backgrounds in the Mac app.
+
+---
+
+# Bubble exploration (parked)
+
+> Source of truth for that feel: `explorations/bubble/pop-prototype.html`.
 
 ## Figma
 Bubble states (menu bar, forming, full, pop, rest prompt): https://www.figma.com/design/1rfXQob7GLFszrt3aOKpDI
